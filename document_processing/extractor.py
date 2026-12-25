@@ -11,7 +11,7 @@ def extract_field(file_path):
     for paragraph in document.paragraphs:
 
         #retrieves text from paragarph and stores it in text
-        text = paragarph.txt.strip();
+        text = paragraph.text.strip();
         if ":" in text:
             key,value = text.split(":", 1)
 
@@ -19,6 +19,6 @@ def extract_field(file_path):
             value = value.strip()
 
             if key and value:
-                fields[key] = value
+                field[key] = value
 
-    return fields
+    return field
